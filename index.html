@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><style>
+body{margin:0;padding:8px;font:13px system-ui;color:#eee;background:#222533}
+header{display:flex;gap:6px;align-items:center;margin-bottom:8px}header b{flex:1}
+.row{display:grid;grid-template-columns:26px 40px 1fr 42px 42px 36px 30px 26px;gap:4px;align-items:center;padding:4px;border:2px solid transparent;border-radius:6px;background:#2e3244;margin-bottom:4px}
+.turn{border-color:#f5c542}.dead{opacity:.5}
+.name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+input{width:100%;box-sizing:border-box;background:#1b1d29;color:#eee;border:1px solid #555;border-radius:4px;text-align:center;padding:3px}
+button{background:#4a4f6a;color:#fff;border:0;border-radius:4px;padding:5px 8px;cursor:pointer}
+small{color:#aaa}
+label{grid-column:1/-1;color:#aaa}label input{width:auto}
+select{grid-column:1/-1;background:#1b1d29;color:#aaa;border:1px solid #555;border-radius:4px}
+.card{background:#2e3244;border:2px solid transparent;border-radius:10px;padding:8px;margin-bottom:6px}
+.card.turn{border-color:#f5c542;background:#38374a}.card.dead{opacity:.5}
+.top{display:flex;gap:4px;align-items:center}
+.who{flex:1;text-align:left;background:none;font-weight:600;font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.who:hover{color:#ffd45e}
+.top button:not(.who){padding:4px 7px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.stats span{display:block;color:#aaa;font-size:11px;text-align:center}
+.bar{height:5px;border-radius:3px;background:#151722;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%}
+</style></head><body>
+<header><b id="round">Раунд 1</b><button id="next">Следующий ход ▶</button><button id="reset">Сброс</button></header>
+<div id="list"></div>
+<p>Бонус к d20: <input id="bonus" value="0" style="width:48px"></p>
+<p><label><input type="checkbox" id="toInit" checked> Записывать бросок в инициативу</label></p>
+<div id="rolls"></div>
+<button id="add">+ Добавить персонажа</button> <button id="clear">Убрать монстров</button>
+<p><small id="info">Нажмите на имя, чтобы показать токен. ✎ — переименовать. В HP можно писать -7 или +5.</small></p>
+<script type="module" src="main.js"></script>
+</body></html>

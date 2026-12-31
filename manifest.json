@@ -1,0 +1,15 @@
+{
+ "name": "Боевой трекер",
+ "version": "3.0.0",
+ "manifest_version": 1,
+ "description": "Инициатива, HP и броня",
+ "icon": "/owlbear-tracker/icon.svg",
+ "action": {
+  "title": "Бой",
+  "icon": "/owlbear-tracker/icon.svg",
+  "popover": "/owlbear-tracker/index.html",
+  "width": 400,
+  "height": 600
+ },
+ "background_url": "/owlbear-tracker/background.html"
+}
